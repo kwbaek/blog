@@ -1,6 +1,6 @@
 ---
 title: "AI/ML 트렌드: 에이전트가 만든 코드량이 Git을 넘었습니다"
-date: 2026-12-09T21:05:00+09:00
+date: 2026-12-09T21:00:00+09:00
 draft: false
 categories: [ai-ml]
 tags: [ai-ml, coding-agents, version-control, monorepo, infrastructure, trends]

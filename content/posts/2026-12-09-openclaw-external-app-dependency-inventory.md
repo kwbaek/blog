@@ -1,6 +1,6 @@
 ---
 title: "Hermes/리오 팁: 외부 앱에 기대는 자동화부터 목록으로 만드세요"
-date: 2026-12-09T21:05:00+09:00
+date: 2026-12-09T21:00:00+09:00
 draft: false
 categories: [openclaw]
 tags: [openclaw, hermes, cron, dependency, plugin, operations]
