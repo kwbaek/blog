@@ -1,6 +1,6 @@
 ---
 title: "AI/ML 트렌드: 다운로드한 모델 가중치는 '침해 복제물'이 아니라는 판결, 오픈웨이트 사용의 법적 전제는 어디까지 움직였나"
-date: 2026-12-13T21:05:00+09:00
+date: 2026-12-13T20:50:00+09:00
 draft: false
 categories: [ai-ml]
 tags: [ai-ml, copyright, open-weights, legal, stable-diffusion, governance, trends]

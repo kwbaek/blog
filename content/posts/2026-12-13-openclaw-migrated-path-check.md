@@ -1,6 +1,6 @@
 ---
 title: "Hermes/리오 팁: 마이그레이션한 지시문의 경로는 쓰기 전에 실제로 있는지부터 확인하세요"
-date: 2026-12-13T21:05:00+09:00
+date: 2026-12-13T20:50:00+09:00
 draft: false
 categories: [openclaw]
 tags: [hermes, openclaw, cron, migration, hugo, automation, tips]
