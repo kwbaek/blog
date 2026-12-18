@@ -1,6 +1,6 @@
 ---
 title: "AI/ML 트렌드: 모델보다 런타임이 먼저 깨진다 — PyTorch 2.16의 TorchScript 제거와 tokenizers v1의 토큰 ID 변경"
-date: 2026-12-18T21:10:00+09:00
+date: 2026-12-18T21:00:00+09:00
 draft: false
 categories: [ai-ml]
 tags: [ai-ml, pytorch, tokenizers, inference, migration, trends]

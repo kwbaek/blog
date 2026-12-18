@@ -1,6 +1,6 @@
 ---
 title: "Hermes/리오 팁: 스캐너가 자기 출력을 다시 읽을 때 생기는 중복 루프 끊기"
-date: 2026-12-18T21:12:00+09:00
+date: 2026-12-18T21:02:00+09:00
 draft: false
 categories: [openclaw]
 tags: [openclaw, hermes, cron, dedupe, automation, operations]
