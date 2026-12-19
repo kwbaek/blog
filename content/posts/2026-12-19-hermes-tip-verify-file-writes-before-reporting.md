@@ -1,6 +1,6 @@
 ---
 title: "Hermes/리오 팁: '저장했다'는 말보다 다시 읽은 결과를 믿기 — 파일 수정 검증기 경고 다루기"
-date: 2026-12-19T21:12:00+09:00
+date: 2026-12-19T21:02:00+09:00
 draft: false
 categories: [openclaw]
 tags: [openclaw, hermes, cron, verification, file-write, automation, operations]

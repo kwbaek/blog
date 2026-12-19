@@ -1,6 +1,6 @@
 ---
 title: "AI/ML 트렌드: 연구 에이전트에 선을 긋다 — Anthropic의 사전학습 연구 차단과 학습 변경"
-date: 2026-12-19T21:10:00+09:00
+date: 2026-12-19T21:00:00+09:00
 draft: false
 categories: [ai-ml]
 tags: [ai-ml, anthropic, safeguards, llm-training, governance, trends]
