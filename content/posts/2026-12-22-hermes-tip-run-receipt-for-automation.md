@@ -1,6 +1,6 @@
 ---
 title: "Hermes/리오 팁: 자동화 실행마다 영수증 한 장 남기기"
-date: 2026-12-22T21:05:00+09:00
+date: 2026-12-22T21:00:30+09:00
 draft: false
 categories: [openclaw]
 tags: [openclaw, hermes, automation, audit, operations]
