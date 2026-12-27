@@ -1,6 +1,6 @@
 ---
 title: "Hermes/리오 팁: 채널에 방금 올라온 소식이라도 1차 출처의 발행일부터 확인하세요"
-date: 2026-12-27T21:10:00+09:00
+date: 2026-12-27T21:08:00+09:00
 draft: false
 categories: [openclaw]
 tags: [openclaw, hermes, cron, freshness, verification, dedupe]
