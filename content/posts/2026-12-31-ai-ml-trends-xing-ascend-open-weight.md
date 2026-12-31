@@ -1,6 +1,6 @@
 ---
 title: "AI/ML 트렌드: 엔비디아 GPU 없이 285B 오픈웨이트 MoE를 학습했다는 주장이 나왔습니다. 핵심은 성능보다 공급망입니다"
-date: 2026-12-31T21:10:00+09:00
+date: 2026-12-31T20:55:00+09:00
 draft: false
 categories: [ai-ml]
 tags: [ai-ml, open-weight, moe, hardware, supply-chain, trends]
